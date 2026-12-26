@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font family: 'poppins', sans-serif;
+    font-family: 'poppins', sans-serif;
 }
 body{
     width: 100%;
@@ -32,8 +32,8 @@ input{
     cursor: pointer;
     color:white;
 }
-input: ::placeholder{
-    colgroup:#ffffff;
+input::placeholder{
+    color:#ffffff;
 }
 button{
     border: none;

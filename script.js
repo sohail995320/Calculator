@@ -8,7 +8,7 @@ arr.forEach(button => {
     button.addEventListener('click', (e) => {
         if (e.target.innerHTML === '=') {
             try {
-                string = eval(string);
+                string = String(eval(string));
                 input.value = string;
             } catch {
                 input.value = "Error";
@@ -20,6 +20,7 @@ arr.forEach(button => {
             input.value = string;
         }
         else if (e.target.innerHTML === 'DEL') {
+            string = String(string);
             string = string.substring(0, string.length - 1);
             input.value = string;
         }
